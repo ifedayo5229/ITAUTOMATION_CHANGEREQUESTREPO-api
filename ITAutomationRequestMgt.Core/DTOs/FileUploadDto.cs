@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ITAutomationRequestMgt.Core.DTOs
+{
+    public class FileUploadDto
+    {
+        public string FileName { get; set; }
+        public byte[] FileBytes { get; set; }
+    }
+}
